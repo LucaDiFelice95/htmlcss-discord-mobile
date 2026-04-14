@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: #fff;
+  line-height: 1;
+  font-weight: 400;
+  max-width: 512px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: "Sigmar", sans-serif;
+  margin-bottom: 1.6rem;
+}
+
+/* ------------------------ */
+/* HEADER */
+/* ------------------------ */
+
+.header__img {
+  width: 100%;
+  display: block;
+}
+
+.main {
+  background: url(assets/img/background.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 3.2rem 1.6rem;
+}
+
+/* ------------------------ */
+/* SECTION DOWNLOAD */
+/* ------------------------ */
+
+.section__download {
+  text-align: center;
+  padding: 1.6rem 3.2rem;
+  margin-bottom: 4rem;
+}
+
+.download__description {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  margin-bottom: 3.2rem;
+}
+
+.btn {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.6rem;
+  text-decoration: none;
+  border-radius: 9px;
+  padding: 1.6rem 0;
+}
+
+.btn--white {
+  color: #333;
+  background-color: #fff;
+  margin-bottom: 0.4rem;
+}
+
+.btn--blue {
+  color: #fff;
+  background-color: #5865f2;
+}
+
+/* ------------------------ */
+/* SECTION CARD */
+/* ------------------------ */
+
+.card {
+  background: linear-gradient(rgba(88, 101, 242, 0.8), rgba(88, 101, 242, 0.5));
+  padding: 4rem 1.6rem;
+  border-radius: 9px;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.section__card .card:last-child {
+  margin: 0;
+}
+
+.card__icon {
+  width: 9rem;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card__description {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  margin-bottom: 3.2rem;
+}
+
+.card__video {
+  display: block;
+  width: 100%;
+  border-radius: 9px;
+}
